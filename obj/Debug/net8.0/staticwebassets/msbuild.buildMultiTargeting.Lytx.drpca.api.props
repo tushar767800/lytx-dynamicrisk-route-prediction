@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Lytx.drpca.api.props" />
-</Project>
