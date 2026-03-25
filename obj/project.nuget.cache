@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "wGCffbYMsMY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\Lytx.drpca.api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.bedrock\\4.0.23.1\\awssdk.bedrock.4.0.23.1.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.bedrockruntime\\4.0.16.4\\awssdk.bedrockruntime.4.0.16.4.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.core\\4.0.3.19\\awssdk.core.4.0.3.19.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.polly\\4.0.5\\awssdk.polly.4.0.5.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.s3\\4.0.19.1\\awssdk.s3.4.0.19.1.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.sso\\4.0.2.17\\awssdk.sso.4.0.2.17.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\awssdk.ssooidc\\4.0.3.18\\awssdk.ssooidc.4.0.3.18.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\microsoft.openapi\\1.2.3\\microsoft.openapi.1.2.3.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\swashbuckle.aspnetcore\\6.4.0\\swashbuckle.aspnetcore.6.4.0.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.4.0\\swashbuckle.aspnetcore.swagger.6.4.0.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.4.0\\swashbuckle.aspnetcore.swaggergen.6.4.0.nupkg.sha512",
+    "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.4.0\\swashbuckle.aspnetcore.swaggerui.6.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

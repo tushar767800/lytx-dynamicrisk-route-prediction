@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\Lytx.drpca.api.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\Lytx.drpca.api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\Lytx.drpca.api.csproj",
+        "projectName": "Lytx.drpca.api",
+        "projectPath": "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\Lytx.drpca.api.csproj",
+        "packagesPath": "C:\\Users\\TUSHARBHAIREMANELast\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\TUSHARBHAIREMANELast\\source\\repos\\Lytx.drpca.api\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\TUSHARBHAIREMANELast\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://cloud-lytx-artifactory.aws.drivecaminc.xyz/artifactory/api/nuget/v3/Lytx-Release-NuGet-Repo/": {},
+          "https://cloud-lytx-artifactory.aws.drivecaminc.xyz/artifactory/api/nuget/v3/Lytx-ThirdParty-NuGet-Repo/": {},
+          "https://cloud-lytx-artifactory.aws.drivecaminc.xyz/artifactory/api/nuget/v3/nuget": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AWSSDK.Bedrock": {
+              "target": "Package",
+              "version": "[4.0.23.1, )"
+            },
+            "AWSSDK.BedrockRuntime": {
+              "target": "Package",
+              "version": "[4.0.16.4, )"
+            },
+            "AWSSDK.Polly": {
+              "target": "Package",
+              "version": "[4.0.5, )"
+            },
+            "AWSSDK.S3": {
+              "target": "Package",
+              "version": "[4.0.19.1, )"
+            },
+            "AWSSDK.SSO": {
+              "target": "Package",
+              "version": "[4.0.2.17, )"
+            },
+            "AWSSDK.SSOOIDC": {
+              "target": "Package",
+              "version": "[4.0.3.18, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
