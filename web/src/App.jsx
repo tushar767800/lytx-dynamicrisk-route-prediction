@@ -45,12 +45,12 @@ export default function App() {
     setDrivers(p => ({ ...p, [driverId]: { ...p[driverId], ack: true } }));
   }
 
-  function handleSendFromDetail(driverId, selectedAlertIds) {
+  function handleSendFromDetail(driverId, selectedAlertIds, audioUrl = null) {
     const d = drivers[driverId];
     const alerts = d.alerts.filter(a => selectedAlertIds.includes(a.id)).map(a => ({ ...a, sentAt: new Date().toISOString() }));
     if (alerts.length === 0) return;
     setSentAlertLog(prev => ({ ...prev, [driverId]: [...(prev[driverId] || []), ...alerts] }));
-    setDriverMobile({ driverId });
+    setDriverMobile({ driverId, audioUrl });
   }
 
   return (
@@ -79,6 +79,7 @@ export default function App() {
           driver={drivers[driverMobile.driverId]}
           driverId={driverMobile.driverId}
           sentAlerts={sentAlertLog[driverMobile.driverId] || []}
+          audioUrl={driverMobile.audioUrl}
           onClose={() => setDriverMobile(null)}
           onAck={handleDriverAckFromMobile}
         />
